@@ -1,0 +1,25 @@
+# Unreal Engine generated files
+
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Visual Studio files
+
+.vs/
+*.suo
+*.user
+*.VC.db
+
+# Build files
+
+*.opensdf
+*.sdf
+*.sln
+*.xcodeproj
+
+# OS files
+
+.DS_Store
+Thumbs.db
